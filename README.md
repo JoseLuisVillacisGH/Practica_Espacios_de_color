@@ -29,3 +29,23 @@ Repositorio para la práctica: "Espacios de color: comparación y casos práctic
 - Conversión de BGR a XYZ mediante OpenCV
 - Separación de los canales XYZ
 - Ejemplo práctico: cálculo de las coordenadas cromáticas a partir de una imagen de ejemplo 
+
+
+## Intrucciones de ejecución
+
+1. Clonar el repositorio
+2. Dentro del Notebook modificar la variable de ruta de imagenes
+3. Ejecutar celdas dentro del Notebook
+
+## Dependencias necesarias
+
+Las dependencias necesarias son:
+- Python
+- OpenCV
+- Numpy
+- Matplotlib
+
+### Instalacion rapida
+
+```bash
+pip install opencv-python numpy matplotlib
