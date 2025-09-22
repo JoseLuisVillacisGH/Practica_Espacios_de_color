@@ -3,7 +3,29 @@ Repositorio para la práctica: "Espacios de color: comparación y casos práctic
 
 ## Espacios de color implementados
 
-###RGB
+### RGB
 - Conversión de BGR a RGB mediante OpenCV
-- Aplicacion de mascaras
+- Aplicación de máscaras
 - Ejemplo práctico: resaltar objetos (Señal de STOP)
+
+### HSV
+- Conversión de BGR a HSV mediante OpenCV
+- Ejemplo práctico: cambios de tono de objetos modificando el canal H (camiseta azul-> camiseta verde)
+
+### CIELAB (Lab)
+- Conversión de BGR a Lab mediante OpenCV
+- Ejemplo práctico: edición de imagen, mediante la modificación manual del canal L para aclarar la imagen sin alterar colores
+
+### YCrCb
+- Conversión de BGR a YCrCb mediante OpenCV
+- Separación de los canales de YCrCb y visualización de ellos
+
+### Escala de grises
+- Conversión de BGR a Escala de grises mediante OpenCV
+- Aplicación de SOBELX
+- Ejemplo práctico: detección de barras verticales en un código de barras mediante el uso de SOBEL X
+
+### XYZ 
+- Conversión de BGR a XYZ mediante OpenCV
+- Separación de los canales XYZ
+- Ejemplo práctico: cálculo de las coordenadas cromáticas a partir de una imagen de ejemplo 
